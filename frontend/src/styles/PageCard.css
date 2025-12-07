@@ -1,0 +1,11 @@
+.page-card {
+  width: 100%;
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 24px;
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #e5e7eb;
+  box-sizing: border-box;
+  box-shadow: 0px 1px 3px rgba(0,0,0,0.05);
+}

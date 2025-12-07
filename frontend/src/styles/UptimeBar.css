@@ -1,0 +1,97 @@
+* {
+  box-sizing: border-box;
+}
+
+.uptime-card {
+  width: 100%;  
+  border: 1px solid #e5e7eb;
+  padding: 10px;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+
+.uptime-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.uptime-title {
+  font-weight: 600;
+  color: #333;
+}
+
+.uptime-status {
+  color: #16a34a;
+  font-weight: 500;
+}
+
+.uptime-bars {
+  display: grid;
+  grid-template-columns: repeat(72, 1fr);
+  gap: 10px;
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+.uptime-bar {
+  height: 40px;
+  border-radius: 2px;
+}
+
+.uptime-bar.up {
+  background-color: #dc2626; /* change this to green once we onboard the real data */
+}
+
+.uptime-bar.warning {
+  background-color: #f59e0b;
+}
+
+.uptime-bar.down {
+  background-color: #22c55e; /* change this to red once we onboard the real data */
+}
+
+.uptime-footer {
+  display: flex;
+  justify-content: space-between;
+  color: #6b7280;
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+.uptime-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.uptime-header-title {
+  font-weight: 600;
+  font-size: 16px;
+  color: #333;
+}
+
+.uptime-select {
+  padding: 6px 12px;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #374151;
+  cursor: pointer;
+  transition: 0.2s;
+  outline: none;
+}
+
+.uptime-select:hover {
+  background: #f3f4f6;
+}
+
+.uptime-select:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.2);
+}   
